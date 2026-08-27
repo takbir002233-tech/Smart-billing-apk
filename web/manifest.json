@@ -1,0 +1,11 @@
+{
+    "name": "স্মার্ট বিলিং",
+    "short_name": "SmartBilling",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#1e3a8a",
+    "theme_color": "#1e3a8a",
+    "description": "Smart Billing and Ledger System",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false
+}

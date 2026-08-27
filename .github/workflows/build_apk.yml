@@ -25,13 +25,11 @@ jobs:
           flutter-version: '3.19.6'
           channel: 'stable'
 
-      - name: Configure Flutter App
-        run: |
-          flutter create . --org com.samrat --project-name smart_billing_flutter
-          flutter pub get
+      - name: Install Dependencies
+        run: flutter pub get
 
       - name: Build Release APK
-        run: flutter build apk --release
+        run: flutter build apk --release --no-tree-shake-icons
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
